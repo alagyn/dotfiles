@@ -384,6 +384,18 @@ hl.window_rule({
     float = true
 })
 
+-- prevent floating windows from maximizing vertically
+hl.window_rule(
+    {
+        name = "prevent-float-v-max",
+        match = {
+            float = true
+        },
+
+        size = {"window_w", "monitor_h * 0.75"}
+    }
+)
+
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",
